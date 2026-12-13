@@ -120,7 +120,7 @@ deprecated==3.0.0
     # via apache-airflow-core
 dill==0.4.1
     # via apache-airflow-core
-django==6.1.2
+django==6.1.4
     # via
     #   airdjang (pyproject.toml)
     #   django-appconf
